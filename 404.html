@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f8d2d1">
+  <title>Page not found | Ambitio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/src/lost-page.css">
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("/fonts/HostGrotesk.ttf") format("truetype"); font-weight: 300 800; font-display: swap; }
+    body { margin: 0; }
+  </style>
+</head>
+<body>
+  <!-- Every address here starts with "/", because this page is shown at any broken link, however deep. -->
+  <main class="lost">
+    <canvas class="lost__scene" aria-hidden="true"></canvas>
+    <a class="lost__logo" href="https://ambitio.club/"><img src="/lost-page/ambitio-logo.svg" alt="Ambitio home" width="172" height="36"></a>
+    <div class="lost__copy" data-lost-copy>
+      <h1 class="lost__title">This link is broken. <em><img src="/lost-page/get-you-home.svg" alt="Let’s get you home."></em></h1>
+      <p class="lost__text">The page may have moved. Start again from home, or tell us what you need.</p>
+      <div class="lost__ways">
+        <a class="lost__button lost__button--dark" href="https://ambitio.club/">Go to the home page</a>
+        <a class="lost__button lost__button--white" href="https://ambitio.club/contact-us/">Talk to us</a>
+      </div>
+    </div>
+  </main>
+  <script type="module">
+    import { mountLighthouse } from "/src/lighthouse.js";
+    mountLighthouse(document.querySelector(".lost"));
+  </script>
+</body>
+</html>

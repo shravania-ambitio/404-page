@@ -1,0 +1,8 @@
+{
+  "name": "ambitio-404-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The page visitors see when a link is broken: a lighthouse, a boat broken in half, and a way home.",
+  "scripts": { "start": "node serve.mjs" }
+}
